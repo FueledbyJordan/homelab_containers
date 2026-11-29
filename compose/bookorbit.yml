@@ -7,8 +7,8 @@ services:
     restart: unless-stopped
     volumes:
       - /var/nfs/Books:/books:z
-      - ${BOOKORBIT_DOWNLOADS_PATH}:/downloads/complete:z
-      - ${BOOKORBIT_SECOND_DOWNLOADS_PATH}:/downloads/second_complete:z
+      - ${BOOKORBIT_DOWNLOADS_PATH:?BOOKORBIT_DOWNLOADS_PATH must be set}:/downloads/complete:z
+      - ${BOOKORBIT_SECOND_DOWNLOADS_PATH:?BOOKORBIT_SECOND_DOWNLOADS_PATH must be set}:/downloads/second_complete:z
     environment:
       APP_URL: https://bookorbit.${INTERNAL_DOMAIN_NAME}
       POSTGRES_DB: ${BOOKORBIT_POSTGRES_DB}
