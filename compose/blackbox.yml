@@ -1,7 +1,7 @@
 ---
 services:
   blackbox:
-    image: prom/blackbox-exporter:v0.28.0
+    image: prom/blackbox-exporter:v0.30.0
     container_name: blackbox
     restart: always
     configs:
