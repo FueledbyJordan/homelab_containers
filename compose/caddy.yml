@@ -1,6 +1,6 @@
 services:
   caddy:
-    image: ghcr.io/fueledbyjordan/caddy:main@sha256:32dd206c0394a8c220324828310311a79d0fd6e420a5244faf9b9b130ec54766
+    image: ghcr.io/fueledbyjordan/caddy:main@sha256:f72204e88f826e854e9d3541273ba37945e217f0d3422a16dbdf475ecd2fbf83
     container_name: caddy
     restart: always
     volumes:
